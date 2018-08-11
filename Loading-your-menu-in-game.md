@@ -59,7 +59,7 @@ menuCheck()
 		{
 			if(players[i]  UseButtonPressed())
 			{
-				self OpenMenu("home");
+				players[i] OpenMenu("home");
 			}
 			
 		}
