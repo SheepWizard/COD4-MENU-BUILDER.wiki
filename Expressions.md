@@ -46,4 +46,4 @@ Some example:
 	when(gametype() == "war")
 
 
-![](https://i.gyazo.com/21808920113cc7a0c28b9aa7eec11c1c.gif)
+![](https://i.gyazo.com/d595b9ba61fca50ab7725dfff1d5e48f.gif)
