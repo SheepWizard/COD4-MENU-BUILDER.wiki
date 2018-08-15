@@ -7,7 +7,7 @@ You can set the alignment in the ItemDef rect settings:
 
 Here is an example of how each alignment is displayed in differnt aspect ratios, the red border being the MenuDef boundries:
 
-![](i.gyazo.com/b20dc40fbed83f56d48411aebb38bd55.gif)
+![](https://i.gyazo.com/b20dc40fbed83f56d48411aebb38bd55.gif)
 
 
 
